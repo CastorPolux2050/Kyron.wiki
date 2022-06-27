@@ -1,5 +1,5 @@
 
-Estamos creando la [Jurisdicción Planetaria](https://sites.google.com/u/8/d/1GQBWcyLo5uRaDadautVt_adbMmiR6NGT/p/1RQELLAKblgLqEKTXc8hhOxMwNkxP4W2B/preview?authuser=8),
+# Estamos creando la [Jurisdicción Planetaria](https://sites.google.com/u/8/d/1GQBWcyLo5uRaDadautVt_adbMmiR6NGT/p/1RQELLAKblgLqEKTXc8hhOxMwNkxP4W2B/preview?authuser=8),
 
 para desarrollar [soluciones OpenSource](https://sites.google.com/u/8/d/1GQBWcyLo5uRaDadautVt_adbMmiR6NGT/p/1Pi7OGuaHAsq73ozuwltsLcifiMsCeis2/preview?authuser=8) basadas en la tecnología Blockchain,
 
@@ -7,13 +7,15 @@ para reemplazar a los Estados Modernos.
 
 
 
-KYRON es un proyecto para crear una comunidad [Humana](https://sites.google.com/u/8/d/1GQBWcyLo5uRaDadautVt_adbMmiR6NGT/p/1MYsHz7KmUwhQs1cMeYY9vDaDzFs3yH-L/preview?authuser=8), organizada;
+
+**KYRON es un proyecto para crear una comunidad [Humana](https://sites.google.com/u/8/d/1GQBWcyLo5uRaDadautVt_adbMmiR6NGT/p/1MYsHz7KmUwhQs1cMeYY9vDaDzFs3yH-L/preview?authuser=8)**, organizada;
 
 para encontrar y hacer
 
 las [SOLUCIONES ](https://sites.google.com/u/8/d/1GQBWcyLo5uRaDadautVt_adbMmiR6NGT/p/1wAwHI_-QxXqqDvmtN86FOpfkqZQVHIJR/preview?authuser=8)a los problemas de vivir en comunidad,
 
 creando la [nueva Democracia](https://sites.google.com/u/8/d/1GQBWcyLo5uRaDadautVt_adbMmiR6NGT/p/1V-MmN4g8jUCD4lIxDxUjtTToBdDeBGx3/preview?authuser=8).
+
 
 
 
